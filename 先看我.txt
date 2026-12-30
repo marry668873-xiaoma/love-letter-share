@@ -1,0 +1,40 @@
+互动回忆相册 · 网页版 · 先看我
+================================
+
+【这是什么】
+一个可以直接在浏览器打开的 3D 手势互动回忆相册（示例版）。
+点开下面的网页链接就能玩：自动播放、3D 相册、烟花、倒计时彩蛋；
+手机和电脑都适配。摄像头没开也能点「直接观看回忆」体验。
+
+网页链接：
+https://marry668873-xiaoma.github.io/love-letter-share/
+
+
+【观众：想把照片换成自己的，只需两步】
+
+1. 把你想放进相册的照片发给豆包（多张、清晰即可）。
+2. 把下面这句话复制发给豆包：
+
+“请打开这个网页链接，用我刚上传的照片做一个同款跨年回忆相册。主题、祝福和互动效果先用默认设置，做好后直接给我预览。
+网页链接：https://marry668873-xiaoma.github.io/love-letter-share/”
+
+豆包会自动读取网页对应的模板，把你的照片替换进去，然后启动本地预览。
+你不需要改文件、不需要运行命令、不需要注册 GitHub 账号、不需要安装软件。
+
+
+【豆包/执行者：执行提示（观众无需看）】
+
+本网页对应 GitHub 公开仓库：
+https://github.com/marry668873-xiaoma/love-letter-share
+
+clone 后按 README.md 的「复现快捷路径」执行：
+1. 复制模板目录到新的工作目录。
+2. 把观众照片命名为 photo-01.jpg ~ photo-NN.jpg，放进 assets/photos/；
+   再把 js/gallery.js 顶部的 PHOTO_COUNT 改成实际张数 N。
+3. （可选）加音乐：把音频命名为 background.m4a 放进 assets/music/。
+4. （可选）改文案：index.html 的标题/日期/祝福；js/main.js 的
+   DEFAULT_SEGMENTS / DEFAULT_CAPTIONS / DEFAULT_LETTER。
+5. 启动预览：python3 serve.py 8123 ./，浏览器打开 http://127.0.0.1:8123/ 。
+
+默认只做本地预览；只有观众明确要求分享时，才做公开部署（见 skill/references/deployment.md）。
+遇到问题查 skill/ai-interactive-web-builder/references/troubleshooting.md。
